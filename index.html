@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explorez l’évolution de l’architecture, de l’habitat d’autrefois aux villes du futur.">
+  <title>Futur antérieur — Housing Evolution</title>
+  <link rel="icon" href="assets/icons/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header site-header--home">
+    <a class="site-header__logo" href="index.html" aria-label="Housing Evolution — accueil">
+      <img class="site-header__logo-image" src="assets/icons/logo.svg" alt="" width="50" height="50">
+    </a>
+
+    <button type="button" lang="en">FR/EN</button>
+
+    <button class="site-header__menu-button" type="button" aria-label="Open menu" popovertarget="menu">
+      <img src="assets/icons/menu.svg" alt="" width="24" height="24">
+    </button>
+
+    <nav class="site-header__menu site-header__menu--home" id="menu" popover aria-label="Main menu">
+      <div class="site-header__menu-header">
+        <a class="site-header__logo" href="index.html" aria-label="Housing Evolution — home">
+          <img class="site-header__logo-image" src="assets/icons/logo.svg" alt="" width="50" height="50">
+        </a>
+        <div class="site-header__menu-controls">
+          <button class="site-header__menu-close" type="button" popovertarget="menu" popovertargetaction="hide" aria-label="Close menu">×</button>
+          <button class="site-header__menu-language" type="button" lang="en">FR/EN</button>
+        </div>
+      </div>
+      <section class="site-header__menu-section">
+        <h2>Articles</h2>
+        <ul class="site-header__menu-list">
+          <li><a class="site-header__menu-link" href="article-1.html"><span>01</span>Homes of the past</a></li>
+          <li><a class="site-header__menu-link" href="article-2.html"><span>02</span>Towards the smart home</a></li>
+          <li><a class="site-header__menu-link" href="article-3.html"><span>03</span>A diversity of future cities</a></li>
+          <li><a class="site-header__menu-link" href="article-4.html"><span>04</span>Architects vs AI</a></li>
+          <li><a class="site-header__menu-link" href="article-5.html"><span>05</span>Technological dependence</a></li>
+        </ul>
+      </section>
+      <section class="site-header__menu-section">
+        <h2>Secondary content</h2>
+        <ul class="site-header__menu-secondary">
+          <li><a class="site-header__menu-link" href="glossary.html">Glossary <span aria-hidden="true">›</span></a></li>
+          <li><a class="site-header__menu-link" href="gallery.html">Gallery <span aria-hidden="true">›</span></a></li>
+        </ul>
+      </section>
+      <ul class="site-header__menu-pages">
+        <li><a class="site-header__menu-link" href="contact.html">Contact</a></li>
+      </ul>
+      <form class="search" role="search" action="#" method="get">
+        <label class="visually-hidden" for="site-search">Search</label>
+        <input id="site-search" name="q" type="search" placeholder="Search">
+        <button type="submit" aria-label="Search">
+          <img src="assets/icons/search 2.svg" alt="" width="18" height="18">
+        </button>
+      </form>
+    </nav>
+  </header>
+<main>
+  <div class="affiche">
+    <!-- Mettez votre photo (sans texte) dans le même dossier, nommée fond.jpg -->
+    <img src="assets/img/home/image-2.avif" alt="Jardin intérieur">
+    <div class="carte">
+      <h1>Futur antérieur</h1>
+      <p>“ L’architecture et son évolution : L’architecture traverse les époques, entre héritage d’hier et visions de demain.”</p>
+    </div>
+  </div>
+
+        <h2 id="intro-title">Le futur antérieur : qu’est-ce que c’est?</h2>
+          <p>Le futur antérieur désigne une expression qui évoque le lien entre le passé, le présent et le futur. Il invite à imaginer ce que le monde sera devenu dans les années à venir, tout en s’inspirant de ce qui a existé auparavant.</p>
+        
+              <section class="home-articles" aria-labelledby="articles-title">
+        <h2 id="articles-title">Articles à découvrir</h2>
+        <div class="home-card-grid">
+ 
+           <a class="home-card__link" href="article-1.html">
+              <img src="assets/img/home/image-4.avif" alt="Cuisine contemporaine équipée" width="626" height="617">
+              <h4>l'habitat d'autrefois</h4>
+             <p>Et si on éteignait tout? Pas de Wi-Fi, pas de chauffage automatique, pas d’objets connectés…</p>
+         <span class="home-card__action">Lire la suite</span>
+          </article>
+            <a class="home-card__link" href="article-2.html">
+              <img src="assets/img/home/image-5.avif" alt="Cuisine contemporaine équipée" width="626" height="617">
+              <h3>Vers la maison intelligente</h3>
+              <p>Avant, une maison avait besoin de nous pour être entretenue. Aujourd’hui, elle peut presque tout faire seule.</p>
+              <span class="home-card__action">Lire la suite</span>
+            </a>
+          </article>
+          <article class="home-card">
+            <a class="home-card__link" href="article-3.html">
+              <img src="assets/img/home/image-6.avif" alt="Rue animée dans une ville du futur" width="626" height="617">
+              <h3>Une diversité de villes futures</h3>
+              <p>Et si, en 2050, une ville pouvait fonctionner comme une machine…</p>
+              <span class="home-card__action">Lire la suite</span>
+            </a>
+          </article>
+          <article class="home-card">
+            <a class="home-card__link" href="article-4.html">
+              <img src="assets/img/home/image-7.avif" alt="Une architecte travaille avec des outils numériques" width="626" height="617">
+              <h3>Architectes vs IA?</h3>
+              <p>Imaginer un bâtiment, créer ses plans, choisir ses matériaux…</p>
+              <span class="home-card__action">Lire la suite</span>
+            </a>
+          </article>
+          <article class="home-card">
+            <a class="home-card__link" href="article-5.html">
+              <img src="assets/img/home/image-8.avif" alt="Une personne utilise des technologies connectées" width="626" height="617">
+              <h3>La dépendance technologique</h3>
+              <p>En quelques décennies, la technologie s’est installée dans nos maisons.</p>
+              <button class="home-card__action">Lire la suite</button>
+            </a>
+          
+
+        <h2 id="more-title">Pour aller plus loin</h2>
+        <article class="home-card home-card--timeline">
+          <a class="home-card__link" href="Timeline.html">
+            <img src="assets/img/home/image-9.avif" alt="Illustration d’inventions et d’innovations" width="626" height="617">
+            <h3>La frise chronologique</h3>
+            <p>Les inventions qui façonneront l’habitat entre 2026 et 2050.</p>
+            <button class="home-card__action">Découvrir</button>
+          </a>
+       
+  </main>
+
+  
+</body>
+</html>
