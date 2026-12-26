@@ -4,28 +4,145 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Home</title>
+
+    
+    <link rel="icon" href="../assets/icons/logo.svg" type="image/svg+xml">
+    <link rel="icon" href="../assets/icons/logo.svg" type="image/png" sizes="96x96">
+    <link rel="apple-touch-icon" href="../assets/icons/logo.svg">
+    <link rel="manifest" href="../assets/icons/logo.svg">
     <link rel="stylesheet" href="../css/style.css">
-    <link rel="icons" href="assets/icons/favicon.svg" type="image/svg+xml">
-    <link rel="icon" href="assets/icons/favicon.png" type="image/png" sizes="96x96">
-    <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
-    <link rel="manifest" href="assets/manifest.json">   
     <script src="../src/language.js"></script>
 </head>
-<body>
-     <header class="site-header site-header--home">
+<body>  
+   <header class="site-header site-header--home">
       <a class="site-header__logo" href="index.html">
         <img class="site-header__logo-image" src="../assets/icons/logo.svg" alt="housing evolution - home page" width="50" height="50">
-      </a>
-      <button class="site-header__menu-button" type="button" aria-label="Open menu" popovertarget="menu">
+      </a> <span>Housing Evolution</span>
+        <a href="../fr/index.html" data-language="en">FR/EN</a>
+<script src="../src/language.js"></script>
+ <button class="site-header__menu-button" type="button" aria-label="Toggle main menu" popovertarget="menu">
         <img src="../assets/icons/menu.svg" alt="" width="24" height="24">
+        <span class="site-header__menu-icon" aria-hidden="true">
+          <span class="site-header__menu-bar"></span>
+          <span class="site-header__menu-bar"></span>
+          <span class="site-header__menu-bar"></span>
+        </span>
       </button>
       <nav class="site-header__menu" id="menu" popover aria-label="Main menu">
-        <div class="entete__outils">
+        <ul class="site-header__menu-list">
+            <div class="entete__outils">
           <img src="../assets/icons/logo.svg" alt="" width="50" height="50">
-          <span class="entete__titre">Housing Evolution</span>
-          <a class="site-header__menu-language" href="../fr/index.html" data-language="fr" aria-label="Switch to French">FR / EN</a>
+                    <span class="entete__titre">Housing Evolution</span>
+                    <a class="site-header__menu-language" href="../en/index.html" data-language="en" aria-label="Switch to English">FR / EN</a>
+    
+      <a class="fermer" href="index.html">
+        <img class="fermer__icone" src="../assets/icons/cross 1.svg" alt="Fermer le menu" width="32" height="32">
+      </a>
+    
+      </p>
+    <nav class="articles" aria-labelledby="titre-articles">
+      <h2 class="articles__titre" id="titre-articles">Articles</h2>
+      <ul class="articles__liste">
+        <li class="articles__item"><a class="articles__lien" href="article1.html">Homes of the past</a></li>
+        <li class="articles__item"><a class="articles__lien" href="article2.html">Towards the smart home</a></li>
+        <li class="articles__item"><a class="articles__lien" href="article3.html">A diversity of future cities</a></li>
+        <li class="articles__item"><a class="articles__lien" href="article4.html">Architects vs. AI?</a></li>
+        <li class="articles__item"><a class="articles__lien" href="article5.html">Technological dependence</a></li>
+      </p>
+    </nav>
+    <section class="infos">
+      <h2 class="infos__titre">More to explore…</h2>
+      <p class="infos__boutons">
+        <a class="bouton" href="glossary.html">Glossary</a>
+        <a class="bouton" href="gallery.html">Gallery</a>
+      </p>
+    </section>
+    <section class="contact">
+      <h2 class="contact__titre">Contact</h2>
+      <form class="recherche" action="#" method="get" role="search">
+        <input class="recherche__champ" type="search" id="recherche" name="q" placeholder="Search">
+        <button class="recherche__bouton" type="submit">
+          <img src="../assets/icons/search 2.svg" alt="Search" width="28" height="28">
+        </button>
+      </form>
+    </section>
         </div>
       </nav>
     </header>
+    <main>
+        <h1>Future Perfect</h1>
+        <q>Architecture and its evolution: Architecture spans the ages, between yesterday’s heritage and tomorrow’s visions.</q>
+
+     <section class="presentation">
+      <h2 class="presentation__titre">What is the future perfect?</h2>
+      <p class="presentation__texte">The future perfect evokes the link between the past, the present and the future. It invites us to imagine what the world will have become in the years ahead, while drawing inspiration from what came before.</p>
+    </section>
+     <section class="articles" aria-labelledby="titre-articles">
+      <h2 class="articles__titre" id="titre-articles">Articles to discover</h2>
+
+      <article class="carte">
+        <img class="carte__image" src="../assets/img/home/image-4.avif" alt="Stone staircase and wooden door in a traditional home" width="320" height="180" loading="lazy">
+        <h3 class="carte__titre">Homes of the past</h3>
+        <p class="carte__texte">What if we switched everything off? No Wi-Fi, no automatic heating, no connected devices…</p>
+        <a class="carte__bouton" href="article1.html">Read more<span class="visuellement-cache"></span></a>
+      </article>
+
+      <article class="carte">
+        <img class="carte__image" src="../assets/img/home/image-5.avif" alt="Kitchen fitted with colourful appliances" width="320" height="180" loading="lazy">
+        <h3 class="carte__titre">Towards the smart home</h3>
+        <p class="carte__texte">In the past, a home needed us to look after it. Today…</p>
+        <a class="carte__bouton" href="article2.html">Read more<span class="visuellement-cache"></span></a>
+      </article>
+
+      <article class="carte">
+        <img class="carte__image" src="../assets/img/home/image-6.avif" alt="Illuminated futuristic city built into a cliff" width="320" height="180" loading="lazy">
+        <h3 class="carte__titre">A diversity of future cities</h3>
+        <p class="carte__texte">What if, in 2050, a city could work like a machine…</p>
+        <a class="carte__bouton" href="article3.html">Read more<span class="visuellement-cache"></span></a>
+      </article>
+
+      <article class="carte">
+        <img class="carte__image" src="../assets/img/home/image-7.avif" alt="An architect builds a model beside a robotic arm" width="320" height="180" loading="lazy">
+        <h3 class="carte__titre">Architects vs. AI?</h3>
+        <p class="carte__texte">Imagining a building, drawing its plans, choosing its materials…</p>
+        <a class="carte__bouton" href="article4.html">Read more<span class="visuellement-cache"></span></a>
+      </article>
+
+      <article class="carte">
+        <img class="carte__image" src="../assets/img/home/image-8.avif" alt="Stressed person facing a screen, surrounded by digital icons" width="320" height="180" loading="lazy">
+        <h3 class="carte__titre">Technological dependence</h3>
+        <p class="carte__texte">In just a few decades, technology has become part of…</p>
+        <a class="carte__bouton" href="article5.html">Read more<span class="visuellement-cache"></span></a>
+      </article>
+    </section>
+
+    <section class="loin" aria-labelledby="titre-loin">
+      <h2 class="loin__titre" id="titre-loin">Explore further</h2>
+
+      <article class="carte">
+        <img class="carte__image" src="../assets/img/home/image-9.avif" alt="Illustration about innovation with scientific icons" width="280" height="140" loading="lazy">
+        <h3 class="carte__titre">Timeline</h3>
+        <p class="carte__texte carte__texte--majuscules">Future inventions from 2026 to 2050.</p>
+        <a class="carte__bouton" href="timeline.html">View page<span class="visuellement-cache"></span></a>
+      </article>
+    </section>
+    </main>
+    <footer class="site-footer site-footer--home">
+      <a class="site-footer__logo" href="index.html">
+        <img class="site-footer__logo-image" src="../assets/icons/logo.svg" alt="housing evolution - home page" width="50" height="50">
+      </a>
+      <nav class="pied__nav" aria-label="Footer links">
+      <ul class="pied__liste">
+        <li><a class="pied__lien" href="othersproject.html">Other projects</a></li>
+        <li><a class="pied__lien" href="about.html">About</a></li>
+        <li><a class="pied__lien" href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+
+    <p class="footer__credit">A project by Safa Boulila (TPC1), created as part of the BUT MMI programme at Marie and Louis Pasteur University.</p>
+    <p class="footer__copyright"><small>© 2026 – FUTURE PERFECT – The evolution of architecture</small></p>
+
+    </footer>
 </body>
 </html>
