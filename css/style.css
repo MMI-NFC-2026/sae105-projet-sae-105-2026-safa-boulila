@@ -494,6 +494,11 @@ main > .presentation {
   margin-inline: auto;
 }
 
+.article--5 > .article__entete {
+  width: 100%;
+  max-width: none;
+}
+
 .article > .affiche,
 .article__entete > .affiche {
   width: 100%;
@@ -504,6 +509,16 @@ main > .presentation {
   display: block;
   width: 100%;
   height: auto;
+}
+
+.article--5 > .affiche {
+ display: block;
+  width: 100vw;
+  height: auto;
+}
+
+.article--5 > .affiche > img {
+  max-width: none;
 }
 
 @media (max-width: 48rem) {
@@ -542,12 +557,11 @@ main > .presentation {
   padding-left: 1.6rem;
   background: var(--couleur-fond-blanc);
   position: relative;
-   width: 100%;
-  height: auto;
+
 }
 
 .article--2 > .article__infos,
-.article--4 > .article__infos {
+.article--5 > .article__infos {
   margin-block: 0;
 }
 
@@ -626,6 +640,12 @@ main > .presentation {
   display: grid;
   gap: 1rem;
   margin-block: 2rem;
+}
+
+.article--5 .article__section .article__section {
+  width: 100%;
+  max-width: none;
+  margin-inline: 0;
 }
 
 .article__soustitre {
