@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -19,7 +19,6 @@
         <span class="site-header__brand">Housing<br>Evolution</span>
       </a>
       <a href="../en/article1.html" data-language="en">FR/EN</a>
-<script src="../src/language.js"></script>
 
       <button class="site-header__menu-button" type="button" aria-label="Toggle main menu" popovertarget="menu">
         <img src="../assets/icons/menu.svg" alt="" width="24" height="24">
@@ -30,17 +29,16 @@
         </span>
       </button>
       <nav class="site-header__menu" id="menu" popover aria-label="Main menu">
-        <ul class="site-header__menu-list">
+        <div class="site-header__menu-list">
             <div class="entete__outils">
                     <img src="../assets/icons/logo.svg" alt="" width="50" height="50">
                     <span class="entete__titre">Housing<br>Evolution</span>
-                    <a class="site-header__menu-language" href="../en/index.html" data-language="en" aria-label="Switch to English">FR / EN</a>
+                    <a class="site-header__menu-language" href="../en/article1.html" data-language="en" aria-label="Switch to English">FR / EN</a>
     
       <a class="fermer" href="index.html">
         <img class="fermer__icone" src="../assets/icons/cross 1.svg" alt="Fermer le menu" width="32" height="32">
       </a>
-    
-      </p>
+            </div>
     <nav class="articles" aria-labelledby="titre-articles">
       <h2 class="articles__titre" id="titre-articles">Articles</h2>
       <ul class="articles__liste">
@@ -68,6 +66,7 @@
         </button>
       </form>
     </section>
+        </div>
       </nav>
     </header>
      <main class="contenu">
@@ -75,18 +74,19 @@
     <article class="article">
 
      
-       <div class="affiche">
-    <img src="../assets/img/home/image-4.avif" alt="Jardin intérieur"height="1500" width="1000">
-    <div class="affiche__carte">
-      <h1>L’habitat d’autrefois</h1>
+      <div class="article__entete">
+        <div class="affiche">
+          <img src="../assets/img/home/image-4.avif" alt="Escalier en pierre et porte en bois dans une maison traditionnelle" width="1000" height="230">
+          <div class="affiche__carte">
+            <h1>L’habitat d’autrefois</h1>
+          </div>
+        </div>
 
-    </div>
-  </div>
-
-      <div class="article__infos">
-        <p class="article__info">384 mots, temps de lecture: 2 min</p>
-        <p class="article__info">Écrit par Safa Boulila, le <time datetime="2026-10-16">16 octobre 2026</time></p>
-        <p class="article__info">Mots-clés: habitat, architecture, matériaux, climat</p>
+        <div class="article__infos">
+          <p class="article__info">384 mots, temps de lecture: 2 min</p>
+          <p class="article__info">Écrit par Safa Boulila, le <time datetime="2026-10-16">16 octobre 2026</time></p>
+          <p class="article__info">Mots-clés: habitat, architecture, matériaux, climat</p>
+        </div>
       </div>
 
       <blockquote class="article__citation">
@@ -122,7 +122,7 @@
 
         <figure class="article__figure">
           <img class="article__photo" src="../assets/img/article/image-18 (1).avif" alt="Puits en pierre avec un seau suspendu, dans un pré" width="340" height="220" loading="lazy">
-          <figcaption class="article__legende">Puit</figcaption>
+          <figcaption class="article__legende">Puits</figcaption>
           <p class="article__source"><a class="article__lien" href="https://musee-prehistoire-eyzies.fr/">https://musee-prehistoire-eyzies.fr/</a></p>
         </figure>
       </section>

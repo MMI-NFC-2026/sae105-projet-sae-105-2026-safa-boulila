@@ -269,7 +269,7 @@ main > .loin {
   margin-left: 0px;
   padding: 7px 10px;
   border-radius: 0px;
-  background: var( --couleur-action-rouge);
+  background: var( --couleur-action-terre);
   color: #fff;
   font-size: 11px;
   text-decoration: none;
@@ -298,6 +298,7 @@ main > .loin > .loin__titre {
   color: var(--couleur-texte-brun); 
   font-family: var(--typographie-famille-imbue), Georgia, serif;
   font-size: 2.3rem;
+  text-transform: uppercase;
 }
 
  main > .articles > .carte .carte__image,
@@ -411,7 +412,7 @@ main > .loin > .loin__titre {
   height: 3.5rem;
   align-items: center;
   justify-content: center;
-  background: var(--couleur-surface-ivoire);
+
 }
 
 .site-footer__logo-image {
@@ -478,3 +479,181 @@ main > .presentation {
   font-weight: 400;
   line-height: 1.6;
 }
+
+.article {
+  padding-bottom: 2rem;
+}
+
+.article__entete {
+  display: grid;
+  width: calc(100% - 2rem);
+  max-width: 70rem;
+  grid-template-columns: minmax(0, 2fr) minmax(14rem, 1fr);
+  align-items: center;
+  gap: 0;
+  margin-inline: auto;
+}
+
+.article > .affiche,
+.article__entete > .affiche {
+  width: 100%;
+}
+
+.article > .affiche > img,
+.article__entete > .affiche > img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 48rem) {
+  .article__entete {
+    width: 100%;
+    grid-template-columns: 1fr;
+  }
+
+  .article__entete > .article__infos {
+    padding: 1.25rem 1.5rem;
+  }
+
+  .article__entete > .article__infos .article__info {
+    margin-left: 1.6rem;
+  }
+}
+
+
+.article__infos,
+.article__citation,
+.article__intro,
+.article__section {
+  width: calc(100% - 2rem);
+  max-width: 56rem;
+  box-sizing: border-box;
+  margin-inline: auto;
+}
+
+.article__infos {
+  display: grid;
+  width: 100%;
+  height: auto;
+  gap: 0.5rem;
+  margin-block: 1rem;
+  padding: 1rem;
+  padding-left: 1.6rem;
+  background: var(--couleur-fond-blanc);
+  position: relative;
+   width: 100%;
+  height: auto;
+}
+
+.article__entete > .article__infos {
+  margin: 0;
+}
+
+.article__infos::before {
+  position: absolute;
+  inset: 0.5rem auto;
+  left: 0.5rem;
+  width: 0.60rem;
+  border-top-left-radius: 0.75rem;
+  border-top-right-radius: 0.75rem;
+  border-bottom-left-radius: 0.75rem;
+  border-bottom-right-radius: 0.75rem;
+  background: var(--couleur-texte-brun);
+  content: "";
+  
+}
+
+.article__info {
+  margin: 0;
+  color: #3F5D5C;
+  font-family: var(--typographie-famille-inder), Arial, sans-serif;
+  font-size: 0.8rem;
+  font-weight: 400;
+  line-height: 1.4;
+ 
+}
+
+.article__citation {
+  margin-block: 1.5rem;
+  padding: 1.25rem;
+  border-radius: 0.25rem;
+  background: var(--couleur-surface-sable);
+  width: 100%;
+  height: auto;
+}
+
+.article__entete + .article__citation {
+  margin-top: 0;
+}
+
+.article__citation p {
+  margin: 0;
+  color: #752A0D;
+  font-family: var(--typographie-famille-imbue), Georgia, serif;
+  font-size: clamp(2.25rem, 4vw, 1.75rem);
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.article__auteur {
+  margin-top: 0.75rem;
+  color:#522A11;
+  font-family: var(--typographie-famille-imbue), Arial, sans-serif;
+  font-size: 1.5rem;
+  Font-weight: 700;
+  font-style: normal;
+  text-align: right;
+}
+
+.article__intro {
+  margin-block: 1.5rem;
+  padding: 1rem;
+  background: var(--couleur-fond-blanc);
+  font-family: var(--typographie-famille-inder), Arial, sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+.article__section {
+  display: grid;
+  gap: 1rem;
+  margin-block: 2rem;
+}
+
+.article__soustitre {
+  margin: 0;
+  color: var(--couleur-texte-brun);
+  font-family: var(--typographie-famille-imbue), Georgia, serif;
+  font-size: clamp(1.5rem, 5vw, 2rem);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.article__section > p {
+  margin: 0;
+  font-family: var(--typographie-famille-inder), Arial, sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+
+
+.article__photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 340 / 220;
+  border-radius: 0.125rem;
+  object-fit: cover;
+}
+
+.article__legende {
+  margin: 0;
+  color: #5C5C5C;
+  font-family: var(--typographie-famille-inder), Arial, sans-serif;
+  font-size: 0.875rem;
+  text-align: left;
+}
+
