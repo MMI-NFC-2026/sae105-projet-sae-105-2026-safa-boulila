@@ -525,6 +525,7 @@ main > .presentation {
 .article__infos,
 .article__citation,
 .article__intro,
+.article__texte,
 .article__section {
   width: calc(100% - 2rem);
   max-width: 56rem;
@@ -546,7 +547,8 @@ main > .presentation {
   height: auto;
 }
 
-.article--2 > .article__infos {
+.article--2 > .article__infos,
+.article--3 > .article__infos {
   margin-block: 0;
 }
 
@@ -615,6 +617,15 @@ main > .presentation {
   margin-block: 1.5rem;
   padding: 1rem;
   background: var(--couleur-fond-blanc);
+  font-family: var(--typographie-famille-inder), Arial, sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+.article__texte {
+  margin-block: 1rem;
+  color: var(--couleur-texte-principal);
   font-family: var(--typographie-famille-inder), Arial, sans-serif;
   font-size: 1rem;
   font-weight: 400;
