@@ -546,6 +546,10 @@ main > .presentation {
   height: auto;
 }
 
+.article--2 > .article__infos {
+  margin-block: 0;
+}
+
 .article__entete > .article__infos {
   margin: 0;
 }
@@ -583,7 +587,8 @@ main > .presentation {
   height: auto;
 }
 
-.article__entete + .article__citation {
+.article__entete + .article__citation,
+.article__infos + .article__citation {
   margin-top: 0;
 }
 
@@ -637,6 +642,43 @@ main > .presentation {
   font-size: 1rem;
   font-weight: 400;
   line-height: 1.6;
+}
+
+.article__figure--comparaison {
+  display: grid;
+  width: 100%;
+  grid-template-columns: minmax(0, 1fr);
+  margin: 0;
+}
+
+.article__figure--comparaison > .article__photo,
+.article__etiquettes {
+  grid-area: 1 / 1;
+}
+
+.article__etiquettes {
+  display: flex;
+  align-items: flex-start;
+  margin: 0;
+  padding: 1rem 1rem 0;
+  pointer-events: none;
+}
+
+.article__etiquette {
+  flex: 1;
+  color: #fff;
+  font-family: var(--typographie-famille-imbue), Georgia, serif;
+  font-size: clamp(4.25rem, 4vw, 1.75rem);
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.article__etiquette:first-child {
+  text-align: left;
+}
+
+.article__etiquette:last-child {
+  text-align: right;
 }
 
 
