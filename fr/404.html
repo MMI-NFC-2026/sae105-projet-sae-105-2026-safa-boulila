@@ -1,19 +1,68 @@
 <!DOCTYPE html>
 <script defer src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script>
 <title>404 - Page Non trouvée</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header class="site-header site-header--home">
+  <a class="site-header__logo" href="index.html">
+    <img class="site-header__logo-image" src="../assets/icons/logo.svg" alt="Housing Evolution" width="50" height="50">
+    <span class="site-header__brand">Housing<br>Evolution</span>
+  </a>
+  <a class="site-header__language" href="../en/404.html" data-language="en" aria-label="Switch to English">FR / EN</a>
+  <button class="site-header__menu-button" type="button" aria-label="Ouvrir le menu" popovertarget="menu">
+    <img src="../assets/icons/menu.svg" alt="" width="24" height="24">
+  </button>
+  <nav class="site-header__menu" id="menu" popover aria-label="Menu principal">
+    <div class="entete__outils">
+      <img src="../assets/icons/logo.svg" alt="" width="82" height="82">
+      <span class="entete__titre">Housing<br>Evolution</span>
+      <span class="entete__menu-label">Menu</span>
+      <a class="site-header__menu-language" href="../en/404.html" data-language="en">FR / EN</a>
+      <button class="fermer" type="button" popovertarget="menu" popovertargetaction="hide" aria-label="Fermer le menu">×</button>
+    </div>
+    <nav class="articles" aria-labelledby="titre-articles">
+      <h2 class="articles__titre" id="titre-articles">Articles</h2>
+      <ul class="articles__liste">
+        <li class="articles__item"><a class="articles__lien" href="article1.html">L’habitat d’autrefois</a></li>
+        <li class="articles__item"><a class="articles__lien" href="article2.html">Vers la maison intelligente</a></li>
+        <li class="articles__item"><a class="articles__lien" href="article3.html">Une diversité de villes futures</a></li>
+        <li class="articles__item"><a class="articles__lien" href="article4.html">Architectes vs IA?</a></li>
+        <li class="articles__item"><a class="articles__lien" href="article5.html">La dépendance technologique</a></li>
+      </ul>
+    </nav>
+    <section class="infos">
+      <h2 class="infos__titre">plus d’infos…</h2>
+      <p class="infos__boutons">
+        <a class="bouton" href="glossaire.html">Glossaire</a>
+        <a class="bouton" href="galerie.html">Galerie</a>
+      </p>
+    </section>
+    <section class="contact">
+      <h2 class="contact__titre">Contact</h2>
+      <form class="recherche" action="index.html" method="get" role="search">
+        <input class="recherche__champ" type="search" id="recherche" name="q" placeholder="Rechercher">
+        <button class="recherche__bouton" type="submit">
+          <img src="../assets/icons/search 2.svg" alt="Rechercher" width="30" height="30">
+        </button>
+      </form>
+    </section>
+  </nav>
+</header>
+<main>
 <h1>Page Non trouvée</h1>
 <form action="index.html" method="GET" >
     <label for="q">Text à chercher :</label>
     <input type="text" id="q" name="q" x-model="q">
     <button type="submit">Rechercher</button>
 </form>
-<a href="../en/404.html" data-language="en">English</a>
+</main>
 <script src="../src/language.js"></script>
-<footer>
-        <footer class="site-footer site-footer--home">
+<footer class="site-footer site-footer--home">
       <a class="site-footer__logo" href="index.html">
         <img class="site-footer__logo-image" src="../assets/icons/logo.svg" alt="housing evolution - home page" width="50" height="50">
-         <nav class="footer__nav" aria-label="Liens du pied de page">
+      </a>
+      <nav class="footer__nav" aria-label="Liens du pied de page">
       <ul class="footer__liste">
         <li><a class="footer__lien" href="autreprojet.html">Autres projets</a></li>
         <li><a class="footer__lien" href="àpropos.html">À propos</a></li>
@@ -25,4 +74,5 @@
     <p class="footer__copyright"><small>© 2026 – FUTUR ANTERIEUR–Evolution de l’architecture</small></p>
 
     </footer>
+</body>
 </html>

@@ -15,13 +15,14 @@
 </head>
 <body>  
    <header class="site-header site-header--home">
-      <a class="site-header__logo" href="index.html">
-        <img class="site-header__logo-image" src="../assets/icons/logo.svg" alt="housing evolution - home page" width="50" height="50">
-      </a> <span>Housing Evolution</span>
+     <a class="logo" href="index.html">
+  <img class="logo__image" src="../assets/icons/logo.svg" alt="" width="48" height="48">
+  <span class="logo__texte">Housing <br>Evolution</span>
+</a>
+<section class="entete">
        <a href="../en/index.html" data-language="en">FR/EN</a>
 <script src="../src/language.js"></script> 
-
-      <button class="site-header__menu-button" type="button" aria-label="Toggle main menu" popovertarget="menu">
+ <button class="site-header__menu-button" type="button" aria-label="Toggle main menu" popovertarget="menu">
         <img src="../assets/icons/menu.svg" alt="" width="24" height="24">
         <span class="site-header__menu-icon" aria-hidden="true">
           <span class="site-header__menu-bar"></span>
@@ -30,83 +31,84 @@
         </span>
       </button>
       <nav class="site-header__menu" id="menu" popover aria-label="Main menu">
-        <ul class="site-header__menu-list">
-            <div class="entete__outils">
-                    <img src="../assets/icons/logo.svg" alt="" width="50" height="50">
-                    <span class="entete__titre">Housing Evolution</span>
-                    <a class="site-header__menu-language" href="../en/index.html" data-language="en" aria-label="Switch to English">FR / EN</a>
-    
-      <a class="fermer" href="index.html">
-        <img class="fermer__icone" src="../assets/icons/cross 1.svg" alt="Fermer le menu" width="32" height="32">
-      </a>
-    
-      </p>
-    <nav class="articles" aria-labelledby="titre-articles">
+        <div class="entete__outils">
+          <img src="../assets/icons/logo.svg" alt="" width="50" height="50">
+          <span class="entete__titre">Housing<br>Evolution</span>
+          <title class="entete__menu-label">Menu</title>
+          <button class="fermer" type="button" popovertarget="menu" popovertargetaction="hide" aria-label="Close menu">
+            <img class="fermer__icone" src="../assets/icons/cross 1.svg" alt="" width="25" height="25">
+          </button>
+        </div>
+        <nav class="articles" aria-labelledby="titre-articles">
       <h2 class="articles__titre" id="titre-articles">Articles</h2>
       <ul class="articles__liste">
-        <li class="articles__item"><a class="articles__lien" href="article1.html">L’habitat d’autrefois</a></li>
+        <li class="articles__item"><a class="articles__lien" href="article1.html">L'habitat d'autrefois</a></li>
         <li class="articles__item"><a class="articles__lien" href="article2.html">Vers la maison intelligente</a></li>
         <li class="articles__item"><a class="articles__lien" href="article3.html">Une diversité de villes futures</a></li>
-        <li class="articles__item"><a class="articles__lien" href="article4.html">Architectes vs IA?</a></li>
+        <li class="articles__item"><a class="articles__lien" href="article4.html">Architects vs IA?</a></li>
         <li class="articles__item"><a class="articles__lien" href="article5.html">La dépendance technologique</a></li>
       </ul>
-    </nav>
-
-    <section class="infos">
-      <h2 class="infos__titre">plus d’infos…</h2>
+        </nav>
+        <section class="infos">
+      <h2 class="infos__titre">Plus d'infos…</h2>
       <p class="infos__boutons">
         <a class="bouton" href="glossaire.html">Glossaire</a>
         <a class="bouton" href="galerie.html">Galerie</a>
       </p>
-    </section>
-    <section class="contact">
+        </section>
+        <section class="contact">
       <h2 class="contact__titre">Contact</h2>
-      <form class="recherche" action="recherche.html" method="get" role="search">
-        <input class="recherche__champ" type="search" id="recherche" name="q" placeholder="Rechercher">
+      <form class="recherche" action="#" method="get" role="Rechercher">
+        <input class="recherche__champ" type="search" id="recherche" name="q" placeholder="Search">
         <button class="recherche__bouton" type="submit">
-          <img src="../assets/icons/search 2.svg" alt="Lancer la recherche" width="28" height="28">
+          <img src="../assets/icons/search 2.svg" alt="Search" width="28" height="28">
         </button>
       </form>
-    </section>
+        </section>
       </nav>
-    </header>
+    </section>
+  </header>
     <main>
-        <h1>Futur antérieur</h1>
-        <q> L’architecture et son évolution : L’architecture traverse les époques, entre héritage d’hier et visions de demain.</q>
 
+     <div class="affiche">
+    <img src="../assets/img/home/image-2.avif" alt="Jardin intérieur"height="1500" width="1000">
+    <div class="affiche__carte">
+      <h1>Futur antérieur</h1>
+      <p>“ L’architecture et son évolution : L’architecture traverse les époques, entre héritage d’hier et visions de demain.”</p>
+    </div>
+  </div>
      <section class="presentation">
-      <h2 class="presentation__titre">Le futur antérieur: qu’est-ce que c’est;?</h2>
+      <h2 class="presentation__titre">Le futur antérieur: qu’est-ce que c’est ?</h2>
       <p class="presentation__texte">Le futur antérieur désigne une expression qui évoque le lien entre le passé, le présent et le futur. Il invite à imaginer ce que le monde sera devenu dans les années à venir, tout en s’inspirant de ce qui a existé auparavant.</p>
     </section>
      <section class="articles" aria-labelledby="titre-articles">
       <h2 class="articles__titre" id="titre-articles">Articles à découvrir</h2>
-
-      <article class="carte">
-        <img class="carte__image" src="../assets/img/home/image-4.avif" alt="Escalier en pierre et porte en bois dans une maison traditionnelle" width="320" height="180" loading="lazy">
+      <div class="carte">
+         <img class="carte__image" src="../assets/img/home/image-4.avif" alt="Escalier en pierre et porte en bois dans une maison traditionnelle" width="320" height="180" loading="lazy">
         <h3 class="carte__titre">L’habitat d’autrefois</h3>
         <p class="carte__texte">Et si on éteignait tout? Pas de Wi-Fi, pas de chauffage automatique, pas d’objets connectés…</p>
         <a class="carte__bouton" href="article1.html">Lire la suite<span class="visuellement-cache"></span></a>
-      </article>
+      </div>
 
       <article class="carte">
         <img class="carte__image" src="../assets/img/home/image-5.avif" alt="Cuisine équipée d’appareils électroménagers colorés" width="320" height="180" loading="lazy">
         <h3 class="carte__titre">Vers la maison intelligente</h3>
         <p class="carte__texte">Avant, une maison avait besoin de nous pour être entretenue. Aujourd’hui…</p>
-        <a class="carte__bouton" href="articles2.html">Lire la suite</span></a>
+        <a class="carte__bouton" href="article2.html">Lire la suite</span></a>
       </article>
 
       <article class="carte">
         <img class="carte__image" src="../assets/img/home/image-6.avif" alt="Ville futuriste illuminée creusée dans une falaise" width="320" height="180" loading="lazy">
         <h3 class="carte__titre">Une diversité de villes futures</h3>
         <p class="carte__texte">Et si, en 2050, une ville pouvait fonctionner comme une machine…</p>
-        <a class="carte__bouton" href="articles3.html">Lire la suite</span></a>
+        <a class="carte__bouton" href="article3.html">Lire la suite</span></a>
       </article>
 
       <article class="carte">
         <img class="carte__image" src="../assets/img/home/image-7.avif" alt="Une architecte construit une maquette à côté d’un bras robotisé" width="320" height="180" loading="lazy">
         <h3 class="carte__titre">Architectes vs IA?</h3>
         <p class="carte__texte">Imaginer un bâtiment, créer ses plans, choisir ses matériaux…</p>
-        <a class="carte__bouton" href="articles4.html">Lire la suite</span></a>
+        <a class="carte__bouton" href="article4.html">Lire la suite</span></a>
       </article>
 
       <article class="carte">
@@ -123,27 +125,26 @@
       <article class="carte">
         <img class="carte__image" src="../assets/img/home/image-9.avif" alt="Illustration sur le thème de l’innovation avec des icônes scientifiques" width="280" height="140" loading="lazy">
         <h3 class="carte__titre">Frise chronologique</h3>
-        <p class="carte__texte carte__texte--majuscules">Les inventions futures entre 2026 et 2050.</p>
+        <p class="carte__texte">Les inventions futures entre 2026 et 2050.</p>
         <a class="carte__bouton" href="frise.html">Voir la page</span></a>
       </article>
     </section>
     </main>
-    <footer>
-        <footer class="site-footer site-footer--home">
+    <footer class="site-footer site-footer--home">
       <a class="site-footer__logo" href="index.html">
         <img class="site-footer__logo-image" src="../assets/icons/logo.svg" alt="housing evolution - home page" width="50" height="50">
-         <nav class="pied__nav" aria-label="Liens du pied de page">
-      <ul class="pied__liste">
-        <li><a class="pied__lien" href="autreprojet.html">Autres projets</a></li>
-        <li><a class="pied__lien" href="àpropos.html">À propos</a></li>
-        <li><a class="pied__lien" href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
+      </a>
+      <nav class="pied__nav" aria-label="Liens du pied de page">
+        <ul class="pied__liste">
+          <li><a class="pied__lien" href="autreprojet.html">Autres projets</a></li>
+          <li><a class="pied__lien" href="àpropos.html">À propos</a></li>
+          <li><a class="pied__lien" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
 
 
-    <p class="footer__credit">Projet réalisé par Boulila Safa (TPC1) dans le cadre du BUT MMi – Université Marie et Louis Pasteur</p>
-    <p class="footer__copyright"><small>© 2026 – FUTUR ANTERIEUR–Evolution de l’architecture</small></p>
-
+      <p class="footer__credit">Projet réalisé par Boulila Safa (TPC1) dans le cadre du BUT MMi – Université Marie et Louis Pasteur</p>
+      <p class="footer__copyright"><small>© 2026 – FUTUR ANTERIEUR – Evolution de l’architecture</small></p>
     </footer>
 </body>
 </html>

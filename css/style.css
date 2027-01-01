@@ -1,0 +1,480 @@
+
+/* 1. Variables 
+   -------------------------------------------------------------------------- */
+:root {
+  /* Défaut */
+  /* color */
+  --couleur-accent-sable: #d1c1aa;
+  --couleur-accent-terre: #aa8b5f;
+  --couleur-action-rouge: #b52632;
+  --couleur-action-terre: #752a0d;
+  --couleur-bordure-sombre: #000000;
+  --couleur-fond-blanc: #ffffff;
+  --couleur-fond-olive-clair: #dbe5ab;
+  --couleur-fond-sauge: #dee4c4;
+  --couleur-surface-ivoire: #fff8d3;
+  --couleur-surface-sable: #d1c1aa;
+  --couleur-texte-brun: #522a11;
+  --couleur-texte-inverse: #ffffff;
+  --couleur-texte-principal: #0a0400;
+  --couleur-texte-secondaire: #525252;
+  /* number */
+  --espacement-0: 0rem;
+  --espacement-4: 0.25rem;
+  --espacement-8: 0.5rem;
+  --espacement-12: 0.75rem;
+  --espacement-16: 1rem;
+  --espacement-24: 1.5rem;
+  --espacement-32: 2rem;
+  --typographie-taille-12: 0.75rem;
+  --typographie-taille-13: 0.8125rem;
+  --typographie-taille-15: 0.9375rem;
+  --typographie-taille-16: 1rem;
+  --typographie-taille-24: 1.5rem;
+  --typographie-taille-40: 2.5rem;
+  /* string */
+  --typographie-famille-imbue: Imbue;
+  --typographie-famille-inder: Inder;
+  --typographie-famille-kavoon: Kavoon;
+}
+/* 2. Bases — « Ta première feuille de style » (CM 7),
+   puis « Ta feuille de style, augmentée » (CM 8)
+   -------------------------------------------------------------------------- */
+@font-face {
+  font-family: "Kavoon";
+  src: url("../assets/fonts/Kavoon-regular-400-normal.woff2") format("woff2");
+  font-weight: 400 ;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inder";
+  src: url("../assets/fonts/Inder-regular-200-normal.woff2") format("woff2");
+  font-weight: 200;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Imbue";
+  src: url("../assets/fonts/Imbue-semibold-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Imbue";
+  src: url("../assets/fonts/Imbue-regular-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+body {
+  margin: 0;
+  font-family: "Inder ", system-ui, sans-serif;
+  font-size: var(--typographie-taille-16);
+  line-height: 1.6;
+  color: var(--texte);
+  background-color: var(--surface);
+  overflow-wrap: break-word; /* zoom 200 % : un mot trop long se coupe au lieu de déborder */
+  margin: 0;
+  background: var(--couleur-fond-sauge);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  line-height: 1.55;
+}
+a {
+  color: var( --couleur-texte-brun);
+  text-decoration: none;
+}
+
+
+a:hover {
+  color: #8a542b;
+}
+
+.site-header {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  min-height: 5rem;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 1rem;
+  padding: 0.65rem clamp(1rem, 5vw, 4rem);
+  background: var( --couleur-accent-sable);
+}
+
+.site-header > a[data-language],
+.site-header > .site-header__menu-language {
+  margin-left: auto;
+}
+
+.site-header > .entete {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-left: auto;
+}
+
+.site-header > .entete > a[data-language] {
+  margin-left: 0;
+}
+.site-header {
+  font-family: "imbue","regular",serif;
+  font-size: var(--typographie-taille-24);
+  color: var(--couleur-texte-brun);
+  text-decoration: none;
+}
+
+
+.site-header__logo,
+.site-header--home > .logo {
+  display: inline-flex;
+  align-items: center;
+  flex: 0 0 auto;
+  gap: 0.5rem;
+  min-width: 0;
+  text-decoration: none;
+  color: var(--couleur-texte-brun);
+}
+
+.site-header__brand,
+.logo__texte,
+.entete__titre {
+  display: block;
+  color: var(--couleur-texte-brun);
+  font-family: var(--typographie-famille-imbue), Georgia, serif;
+  font-size: 1.6rem;
+  font-weight: 400;
+  line-height: 0.95;
+}
+
+.site-header__menu-button {
+  display: inline-flex;
+  width: 2.5rem;
+  height: 2.5rem;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  margin-left: 0.5rem;
+  padding: 0;
+  border: 0;
+  background: var(--couleur-accent-sable);
+  color: var(--couleur-texte-brun);
+  cursor: pointer;
+}
+
+.site-header > .entete > .site-header__menu-button {
+  margin-left: 0;
+}
+
+.site-header__menu-button img {
+  display: block;
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+
+.affiche {
+  position: relative;          
+  container-type: inline-size;
+}
+
+.affiche-img {
+
+  display: block;
+  width: 100%;
+  aspect-ratio: 462 / 272;
+  object-fit: cover;
+}
+
+.affiche__carte {
+  position: absolute;
+  top: 50%;
+  left: 5%;
+  right: 3%;
+  transform: translateY(-48%);
+  padding: 3cqw 6cqw 4cqw;
+  border-radius: 4cqw;
+  background: rgba(255, 255, 255, .78);
+}
+
+.affiche__carte h1 {
+  margin: 0 0 1cqw;
+  text-align: center;
+  text-transform: uppercase;
+  font-family: "Kavoon","regular",serif;
+  font-size: var(--typographie-taille-40);
+}
+
+.affiche__carte p {
+  margin: 0;
+  color: #111;
+  font-size: 3.3cqw;
+  line-height: 1.35;
+}
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
+h1 { 
+  margin: 0 0 var(--space-2);
+  font-size: var(--typographie-taille-24);
+  font-family: "Kavoon","regular",serif;
+  color: var(--couleur-texte-brun );
+  line-height: 1.2;
+}
+h2 {
+  margin: 0 0 var(--space-2);
+  font-size: var(--typographie-taille-24);
+   font-family: "imbue","bold",serif;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+h3 {
+  margin: 0 0 var(--space-2);
+  font-size: var(--typographie-taille-24);
+  color: var(--couleur-texte-brun);
+  font-family: "imbue","bold",serif;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+p {
+  margin: 0 0 var(--space-2);
+  font-size: var(--typographie-taille-14);
+  color: var(--couleur-texte-principal);
+  font-family: "inder";
+  font-weight: 600;
+  line-height: 1.2;
+}
+S
+
+
+ul,
+dl,
+figure {
+  margin: 0 0 var(--space-3);
+}
+
+main > .loin {
+  padding-bottom: 2rem;
+}
+
+
+
+.carte a {
+  display: inline-block;
+  margin-left: 0px;
+  padding: 7px 10px;
+  border-radius: 0px;
+  background: var( --couleur-action-rouge);
+  color: #fff;
+  font-size: 11px;
+  text-decoration: none;
+}
+
+ main > .articles > .carte,
+ main > .loin > .carte {
+  width: calc(100% - 2rem);
+  max-width: 30rem;
+  margin-inline: auto;
+  overflow: hidden;
+  padding: 0.5rem;
+  border: 1px solid rgba(82, 42, 17, 0.08);
+  border-radius: 0.25rem;
+  background: var(--couleur-fond-blanc);
+  box-shadow: 0 2px 8px rgba(82, 42, 17, 0.08);
+}
+
+main > .articles > .carte + .carte {
+  margin-top: 0.5rem;
+}
+
+main > .articles > .articles__titre,
+main > .loin > .loin__titre {
+  margin-inline: clamp(1rem, 5vw, 2rem);
+  color: var(--couleur-texte-brun); 
+  font-family: var(--typographie-famille-imbue), Georgia, serif;
+  font-size: 2.3rem;
+}
+
+ main > .articles > .carte .carte__image,
+ main > .loin > .carte .carte__image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 0.125rem;
+  object-fit: cover;
+}
+
+
+ main > .articles > .carte .carte__titre,
+ main > .loin > .carte .carte__titre {
+  margin: 0.75rem 0.5rem 0.25rem;
+  color: var(--couleur-texte-brun);
+  font-family: var(--typographie-famille-imbue), Georgia, serif;
+  font-size: 1.25rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+ main > .articles > .carte .carte__texte,
+ main > .loin > .carte .carte__texte {
+  margin: 0 0.5rem 0.75rem;
+  color: var(--couleur-action-terre);
+  font-family: var(--typographie-famille-inder), Arial, sans-serif;
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.45;
+}
+ main > .articles > .carte .carte__bouton,
+ main > .loin > .carte .carte__bouton {
+  margin: 0 0.5rem 0.5rem;
+  padding: 0.4rem 0.75rem;
+  border-radius: 0.125rem;
+  font-family: var(--typographie-famille-inder), Arial, sans-serif;
+  font-size: 0.75rem;
+}
+
+.contenu--glossaire {
+  min-height: 100vh;
+  background: var(--couleur-fond-sauge);
+}
+
+.glossaire__entete {
+  width: 100%;
+}
+
+.glossaire__image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 393 / 245;
+  object-fit: cover;
+}
+
+.glossaire__titre {
+  margin: 0;
+  padding: 0.65rem clamp(1rem, 5vw, 2rem);
+  background:#fff;
+  color: var(--couleur-texte-brun);
+  font-family: var(--typographie-famille-kavoon), Georgia, serif;
+  font-size: clamp(1.5rem, 5vw, 2rem);
+  font-weight: 200;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.glossaire {
+  display: grid;
+  max-width: 52rem;
+  gap: 1rem;
+  margin: 0 auto;
+  padding: 1.25rem clamp(1rem, 5vw, 2rem) 2rem;
+}
+
+.glossaire__entree {
+  margin: 0;
+}
+
+.glossaire__terme {
+  margin: 0 0 0.2rem;
+  color: var(--couleur-texte-brun);
+  font-family: var(--typographie-famille-imbue), Georgia, serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.glossaire__definition {
+  margin: 0;
+  color: var(--couleur-texte-principal);
+  font-family: var(--typographie-famille-inder), Arial, sans-serif;
+  font-size: 0.95rem;
+  font-weight: 400;
+  line-height: 1.45;
+}
+
+.site-footer {
+  display: grid;
+  justify-items: start;
+  gap: 1rem;
+  padding: 1.25rem clamp(1rem, 5vw, 2rem);
+  background: var(--couleur-accent-sable);
+  color: var(--couleur-texte-brun);
+}
+
+.site-footer__logo {
+  display: inline-flex;
+  width: 3.5rem;
+  height: 3.5rem;
+  align-items: center;
+  justify-content: center;
+  background: var(--couleur-surface-ivoire);
+}
+
+.site-footer__logo-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.footer__nav,
+.pied__nav {
+  width: 100%;
+}
+
+.footer__liste,
+.pied__liste {
+  display: grid;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footer__lien,
+.pied__lien {
+  color: var(--couleur-texte-brun);
+  font-family: var(--typographie-famille-inder), Arial, sans-serif;
+  font-size: 0.9rem;
+}.footer__credit,
+.footer__copyright {
+  margin: 0;
+  color: var(--couleur-texte-brun);
+  font-family: var(--typographie-famille-inder), Arial, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+main > .presentation {
+  display: grid;
+  width: 100%;
+  max-width: 56rem;
+  box-sizing: border-box;
+  gap: 1rem;
+  margin-inline: auto;
+  padding: clamp(1.5rem, 5vw, 2rem) clamp(1.25rem, 5vw, 2rem);
+}
+
+.presentation__titre {
+  margin: 0;
+  color: var(--couleur-texte-principal);
+  font-family: var(--typographie-famille-imbue), Georgia, serif;
+  font-size: clamp(1.5rem, 5vw, 2rem);
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.presentation__texte {
+  max-width: 42rem;
+  margin: 0;
+  color: var(--couleur-texte-principal);
+  font-family: var(--typographie-famille-inder), Arial, sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.6;
+}
